@@ -921,3 +921,7 @@ img.has-label { object-position: 100% 100%; }
 
 /* Contact forms: hidden spam trap field */
 .form-hp { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+
+/* Hero over a light photo (contact page bedroom): deeper tint so white text reads */
+.fx-phero--light::after { background: linear-gradient(180deg, rgba(20,18,16,0.6) 0%, rgba(20,18,16,0.42) 40%, rgba(20,18,16,0.78) 100%); }
+.fx-phero--light .f-display, .fx-phero--light .f-body, .fx-phero--light .f-kicker { text-shadow: 0 2px 28px rgba(0,0,0,0.35); }
