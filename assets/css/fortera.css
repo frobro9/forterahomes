@@ -952,3 +952,20 @@ a.fx-card:hover .fx-card-media--plan img { transform: none; }
 @media (max-width: 1100px) { .fx-pcards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 720px) { .fx-pcards { grid-template-columns: 1fr; } }
 .fx-pcard-badge--live { background: #2f6b4a; color: #fff; }
+
+/* Beechwood: suite chooser, distance table */
+.fx-which { margin-top: clamp(2.5rem, 5vw, 4rem); }
+.fx-which h3 { margin-bottom: 1.2rem; }
+.fx-table-wrap { overflow-x: auto; }
+.fx-table { width: 100%; border-collapse: collapse; font-size: 0.95rem; line-height: 1.45; }
+.fx-table th { font-family: var(--serif); font-style: italic; font-weight: 400; color: var(--muted); text-align: left; padding: 0.7rem 1rem 0.7rem 0; border-bottom: 1px solid var(--ink); white-space: nowrap; }
+.fx-table td { padding: 0.85rem 1rem 0.85rem 0; border-bottom: 1px solid var(--line); color: var(--ink); vertical-align: top; }
+.fx-table strong { font-weight: 600; }
+.fx-which .fx-table td:last-child { min-width: 16rem; color: var(--ink-soft); }
+.fx-which-note { margin-top: 1.2rem; max-width: none; }
+.fx-which-note a, .fx-dist-note a { color: var(--ink); text-decoration: underline; text-decoration-color: var(--bronze); text-underline-offset: 3px; }
+.fx-dist { margin-top: 2rem; }
+.fx-dist .fx-table { font-size: 0.9rem; }
+.fx-dist-note { margin-top: 0.7rem; font-size: 0.8rem; color: var(--muted); }
+#guides .jr-list { margin-top: 0; }
+.fx-points + .btn-line { margin-top: clamp(2rem, 3.5vw, 2.8rem); }
