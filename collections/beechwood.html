@@ -23,7 +23,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&family=Cormorant+Garamond:wght@500;600&family=Source+Serif+4:ital,opsz,wght@1,8..60,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/css/fortera.css?v=20261206c">
+  <link rel="stylesheet" href="/assets/css/fortera.css?v=20261207a">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/leaflet/leaflet.css">
   <script src="/assets/leaflet/leaflet.js"></script>
   <style>#neighbourhood-map .nb-tiles{filter:grayscale(1) sepia(.18) brightness(1.06) contrast(.88);}</style>
@@ -35,7 +36,7 @@
       "@type": "ApartmentComplex",
       "@id": "https://forterahomes.ca/collections/beechwood#building",
       "name": "Beechwood Collection",
-      "description": "New two bedroom rental apartments in Beechwood, Ottawa. 8 suites from 860 to 920 sq ft, $2,200 to $2,500 per month. Now leasing, move-ins early 2027.",
+      "description": "Brand new two bedroom rental apartments at 82 Genest St., on the Vanier side of Beechwood Avenue in Ottawa. 8 suites from 860 to 920 sq ft, one or two bathrooms, $2,200 to $2,500 per month. Heat pumps with air conditioning, in-suite laundry, new appliances. Now leasing, move-ins early 2027.",
       "url": "https://forterahomes.ca/collections/beechwood",
       "image": "https://forterahomes.ca/assets/front.jpg",
       "numberOfAccommodationUnits": 8,
@@ -44,7 +45,8 @@
         "streetAddress": "82 Genest St.",
         "addressLocality": "Ottawa",
         "addressRegion": "ON",
-        "addressCountry": "CA"
+        "addressCountry": "CA",
+        "postalCode": "K1L 7X5"
       },
       "landlord": {
         "@type": "Organization",
@@ -85,6 +87,36 @@
         {
           "@type": "LocationFeatureSpecification",
           "name": "HRV ventilation",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Air conditioning (heat pump)",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Brand new appliances",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Large windows",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Sound insulation between suites",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Bell Fibe or Rogers internet access",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Fully accessible suites",
           "value": true
         }
       ],
@@ -128,7 +160,12 @@
           },
           "numberOfAvailableAccommodationUnits": 2
         }
-      ]
+      ],
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 45.4389,
+        "longitude": -75.6727
+      }
     },
     {
       "@type": "FAQPage",
@@ -170,7 +207,7 @@
           "name": "What is included in each suite?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Every suite includes an in-suite washer and dryer, high ceilings, premium kitchen finishes, a private balcony or patio, keyless entry, HRV ventilation, and a smart thermostat. The building also has dedicated storage units and bicycle storage."
+            "text": "Every suite includes an in-suite washer and dryer, brand new appliances, modern finishes, high ceilings, large windows, a private balcony or patio, keyless entry, a heat pump for heating and air conditioning, HRV ventilation, a smart thermostat and sound insulation between suites. The building also has dedicated storage units and bicycle storage."
           }
         },
         {
@@ -178,7 +215,79 @@
           "name": "Where is Beechwood Collection?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Beechwood Collection is at 82 Genest St. in Beechwood South, Ottawa, a short walk from the cafés and shops on Beechwood Avenue and about two minutes from the Ottawa River Pathway. OC Transpo buses run into downtown Ottawa."
+            "text": "Beechwood Collection is at 82 Genest St. in Beechwood South, Ottawa, on the Vanier side of Beechwood Avenue, a few minutes’ walk from the cafés, shops and Metro grocery store on Beechwood. New Edinburgh, Rideau Hall and the river pathways are close by, and OC Transpo buses run into downtown Ottawa."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do the suites have air conditioning?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Every suite has its own heat pump for heating and air conditioning, controlled by a smart thermostat, plus HRV ventilation for fresh air."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What internet options are available?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You can choose your provider, with access to Bell Fibe or Rogers."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are the suites quiet?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The building has sound insulation in the walls and floors between suites, so you hear your own home and not your neighbours."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are the appliances new?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Every suite has brand new appliances, including an in-suite washer and dryer. You will be the first person to use them."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are there accessible suites?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Beechwood Collection includes fully accessible suites, and the ground floor Mackay suites have at-grade access with no stairs."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Beechwood Collection in Vanier or Beechwood?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Both, in a sense. It sits on the Vanier side of Beechwood Avenue in the K1L area, a few minutes' walk from Beechwood's shops and close to New Edinburgh, Lindenlea and Rockcliffe Park."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How far is Beechwood Collection from downtown Ottawa?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "About 2 km from the ByWard Market and the University of Ottawa, and about 3 km from Parliament Hill. That is roughly 10 to 15 minutes by bike, and OC Transpo buses run into downtown."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which suite is best for roommates?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The two bath Manor and Rideau suites suit roommates best, since each person gets a bathroom. A Manor suite works out to $1,200 each per month when split two ways."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What deposit is required?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Deposits follow Ontario rules: a deposit of up to one month's rent, applied to your last month. Ontario does not allow damage deposits."
           }
         },
         {
@@ -242,6 +351,7 @@
         <a href="#included" class="subnav-link">What&rsquo;s included</a>
         <a href="#gallery" class="subnav-link">Gallery</a>
         <a href="#neighbourhood" class="subnav-link">Neighbourhood</a>
+        <a href="#leasing" class="subnav-link">Leasing</a>
         <a href="#faq" class="subnav-link">FAQ</a>
         <a href="#apply" class="btn-line btn-line--bronze">Apply now</a>
       </div>
@@ -264,8 +374,8 @@
           <p class="f-body">At Beechwood Collection you&rsquo;re not just renting a home. You&rsquo;re the first person to ever call it yours. We&rsquo;re leasing now, ahead of our early 2027 opening, so early applicants can lock in their price before the building is finished.</p>
           <ul class="fx-points">
             <li><span><strong>First to live here</strong>: thoughtfully designed suites throughout, including fully accessible units.</span></li>
-            <li><span><strong>Healthy by design</strong>: HRV ventilation keeps the air clean, and smart thermostats keep every suite comfortable.</span></li>
-            <li><span><strong>Built to last</strong>: sound insulation and premium finishes keep suites quiet, with energy-efficient systems keeping bills low.</span></li>
+            <li><span><strong>Comfortable all year</strong>: your own heat pump for heating and air conditioning, HRV fresh-air ventilation and a smart thermostat.</span></li>
+            <li><span><strong>Bright and quiet</strong>: large windows bring in lots of natural light, and sound insulation between suites keeps things peaceful.</span></li>
             <li><span><strong>Space that works</strong>: dedicated storage units plus generous in-suite storage, in layouts built for working from home.</span></li>
           </ul>
         </div>
@@ -287,6 +397,19 @@
           <div class="fx-card-media"><img src="/assets/beechwood/primary-bedroom.jpg" class="has-label" alt="Primary bedroom rendering with balcony door" loading="lazy"></div>
           <div class="fx-card-body"><span class="fx-suite-meta"><span>2nd&ndash;4th floor</span><span>920 sq ft</span><span>From $2,400</span></span><span class="f-display f-m">Two bed, two bath</span><p class="f-body">Manor and Rideau suites across the upper floors, with a second full bath and, on the top floor, executive finishes.</p></div>
         </div>
+      </div>
+    
+      <div class="fx-which" data-in="up">
+        <h3 class="f-display f-s">Which suite is right for you?</h3>
+        <div class="fx-table-wrap"><table class="fx-table">
+          <thead><tr><th>Suite</th><th>Floor</th><th>Layout</th><th>Size</th><th>Rent</th><th>Best for</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Mackay</strong></td><td>Ground</td><td>2 bed, 1 bath</td><td>860 sq ft</td><td>$2,200/mo</td><td>Couples, a home office or guest room, and anyone who wants at-grade access with no stairs</td></tr>
+            <tr><td><strong>Manor</strong></td><td>2nd and 3rd</td><td>2 bed, 2 bath</td><td>920 sq ft</td><td>$2,400/mo</td><td>Roommates, couples on different schedules, and frequent hosts</td></tr>
+            <tr><td><strong>Rideau</strong></td><td>4th (top)</td><td>2 bed, 2 bath, executive finishes</td><td>920 sq ft</td><td>$2,500/mo</td><td>Top-floor privacy and light, with our highest level of finish</td></tr>
+          </tbody>
+        </table></div>
+        <p class="f-body fx-which-note">Splitting with a roommate? A Manor suite works out to $1,200 each per month, with a bathroom each. Still deciding? Read <a href="/blog/2-bedroom-1-bath-vs-2-bath-ottawa">2 bed, 1 bath vs 2 bath</a>.</p>
       </div>
     </section>
 
@@ -449,12 +572,33 @@
           <div data-in="up"><p class="f-body">Every suite comes standard with the features that matter for comfortable, long-term living.</p></div>
         </div>
       <div class="fx-values">
-        <div class="fx-value" data-in="up"><span class="f-kicker">i.</span><span class="f-display f-s">Suite comfort</span><p>In-suite washer and dryer, high ceilings and large windows.</p></div>
-        <div class="fx-value" data-in="up"><span class="f-kicker">ii.</span><span class="f-display f-s">Kitchen &amp; outdoor</span><p>Premium kitchen finishes and a private balcony or patio.</p></div>
-        <div class="fx-value" data-in="up"><span class="f-kicker">iii.</span><span class="f-display f-s">Secure entry</span><p>Keyless entry for every suite.</p></div>
-        <div class="fx-value" data-in="up"><span class="f-kicker">iv.</span><span class="f-display f-s">Healthy air</span><p>HRV ventilation and smart thermostats in every suite.</p></div>
-        <div class="fx-value" data-in="up"><span class="f-kicker">v.</span><span class="f-display f-s">Storage</span><p>Dedicated storage units and bicycle storage.</p></div>
-        <div class="fx-value" data-in="up"><span class="f-kicker">vi.</span><span class="f-display f-s">Efficient &amp; quiet</span><p>Energy-efficient systems and sound insulation between suites.</p></div>
+        <div class="fx-value" data-in="up"><span class="f-kicker">i.</span><span class="f-display f-s">Suite comfort</span><p>In-suite washer and dryer and high ceilings throughout.</p></div>
+        <div class="fx-value" data-in="up"><span class="f-kicker">ii.</span><span class="f-display f-s">Kitchen</span><p>Modern finishes and brand new appliances that no one has used before you.</p></div>
+        <div class="fx-value" data-in="up"><span class="f-kicker">iii.</span><span class="f-display f-s">Natural light</span><p>Large windows, and lots of them, for bright rooms all day.</p></div>
+        <div class="fx-value" data-in="up"><span class="f-kicker">iv.</span><span class="f-display f-s">Heating &amp; cooling</span><p>Your own heat pump for heating and air conditioning, with a smart thermostat.</p></div>
+        <div class="fx-value" data-in="up"><span class="f-kicker">v.</span><span class="f-display f-s">Fresh air</span><p>HRV ventilation brings in fresh air continuously in every suite.</p></div>
+        <div class="fx-value" data-in="up"><span class="f-kicker">vi.</span><span class="f-display f-s">Quiet</span><p>Sound insulation in the walls and floors between suites.</p></div>
+        <div class="fx-value" data-in="up"><span class="f-kicker">vii.</span><span class="f-display f-s">Connected</span><p>Choose your internet provider, with access to Bell Fibe or Rogers.</p></div>
+        <div class="fx-value" data-in="up"><span class="f-kicker">viii.</span><span class="f-display f-s">Secure entry</span><p>Keyless entry for every suite and a clean, well-kept common area.</p></div>
+        <div class="fx-value" data-in="up"><span class="f-kicker">ix.</span><span class="f-display f-s">Storage &amp; outdoor</span><p>Dedicated storage units, bicycle storage and a private balcony or patio.</p></div>
+      </div>
+    </section>
+
+    <section class="fx-sec fx-sec--ink fx-wrap" id="built" aria-label="Built by Fortera">
+      <div class="fx-split2">
+        <div class="fx-split2-text">
+          <span class="f-kicker">Built by Fortera</span>
+          <h2 class="f-display f-l fx-split">Built to<br>live in</h2>
+          <p class="f-body">We built Beechwood ourselves and we&rsquo;re keeping it, so every decision was made the way we&rsquo;d want it for our own home. Backed by 25 years of construction experience.</p>
+          <ul class="fx-points">
+            <li><span><strong>Quiet by design</strong>: sound insulation between suites, so you hear your home and not your neighbours.</span></li>
+            <li><span><strong>Comfortable every season</strong>: heat pumps for heating and air conditioning, with HRV ventilation for fresh air.</span></li>
+            <li><span><strong>Full of light</strong>: large, plentiful windows bring natural light into every room.</span></li>
+            <li><span><strong>Looked after</strong>: a clean, well-kept common area and a responsive team that knows the building inside out.</span></li>
+          </ul>
+          <a href="/our-work" class="btn-line btn-line--light">See how we build</a>
+        </div>
+        <div class="fx-split2-media" data-in="right"><img src="/assets/beechwood/primary-bedroom.jpg" alt="Bright primary bedroom with large windows at Beechwood Collection" loading="lazy"></div>
       </div>
     </section>
 
@@ -486,10 +630,24 @@
           <p class="f-body">One of Ottawa&rsquo;s most walkable neighbourhoods, with the river, the market and downtown all close by.</p>
           <ul class="fx-points">
             <li><span><strong>3 minutes</strong> on foot to JnJ Bakery Caf&eacute; and neighbourhood coffee spots.</span></li>
-            <li><span><strong>2 minutes</strong> to the Ottawa River Pathway for running and cycling.</span></li>
+            <li><span><strong>Minutes</strong> by bike to the Rideau River and Ottawa River pathways for running and cycling.</span></li>
             <li><span><strong>Steps</strong> to OC Transpo bus service into downtown Ottawa.</span></li>
             <li><span><strong>Minutes</strong> from Beechwood Cemetery&rsquo;s 160 acres of walking trails.</span></li>
           </ul>
+          <div class="fx-table-wrap fx-dist"><table class="fx-table">
+            <thead><tr><th>From 82 Genest St.</th><th>Distance</th><th>By bike</th></tr></thead>
+            <tbody>
+              <tr><td>Metro grocery, Beechwood Ave</td><td>250 m</td><td>4 min walk</td></tr>
+              <tr><td>Rideau Hall and New Edinburgh</td><td>1.2 km</td><td>About 6 min</td></tr>
+              <tr><td>ByWard Market</td><td>2 km</td><td>About 10 min</td></tr>
+              <tr><td>University of Ottawa</td><td>2 km</td><td>About 10 min</td></tr>
+              <tr><td>Rideau Centre</td><td>2.1 km</td><td>About 11 min</td></tr>
+              <tr><td>Montfort Hospital</td><td>2.7 km</td><td>About 14 min</td></tr>
+              <tr><td>Parliament Hill</td><td>3 km</td><td>About 15 min</td></tr>
+              <tr><td>St. Laurent Shopping Centre</td><td>3.2 km</td><td>About 16 min</td></tr>
+            </tbody>
+          </table></div>
+          <p class="fx-dist-note">Approximate straight-line distances. Times are estimates.</p>
         </div>
         <div data-in="up">
           <div class="map-filters">
@@ -509,6 +667,66 @@
       </div>
     </section>
 
+    <section class="fx-sec fx-wrap" id="leasing" aria-label="Leasing">
+      <div class="fx-head">
+          <div><span class="f-kicker">Leasing</span><h2 class="f-display f-l fx-split">Leasing,<br>made simple</h2></div>
+          <div data-in="up"><p class="f-body">Clear terms, no surprises, and a real person to answer your questions.</p></div>
+        </div>
+      <div class="fx-values">
+        <div class="fx-value" data-in="up"><span class="f-kicker">i.</span><span class="f-display f-s">Flexible terms</span><p>Choose a 1 year, 2 year, or 3 year or longer lease.</p></div>
+        <div class="fx-value" data-in="up"><span class="f-kicker">ii.</span><span class="f-display f-s">Lock in your rent</span><p>Apply now to secure today&rsquo;s price and your choice of floor before the building opens.</p></div>
+        <div class="fx-value" data-in="up"><span class="f-kicker">iii.</span><span class="f-display f-s">Standard Ontario lease</span><p>Every lease uses Ontario&rsquo;s Standard Form of Lease, and deposits follow Ontario rules: last month&rsquo;s rent, never a damage deposit.</p></div>
+        <div class="fx-value" data-in="up"><span class="f-kicker">iv.</span><span class="f-display f-s">Move in early 2027</span><p>Move-ins start in early 2027. You&rsquo;ll be the first person to live in your suite.</p></div>
+        <div class="fx-value" data-in="up"><span class="f-kicker">v.</span><span class="f-display f-s">Quick screening</span><p>A credit check plus a look at rental history, income and references.</p></div>
+        <div class="fx-value" data-in="up"><span class="f-kicker">vi.</span><span class="f-display f-s">Real answers</span><p>Questions about a suite? Our team follows up personally with every applicant.</p></div>
+      </div>
+    </section>
+
+    <section class="fx-sec fx-sec--stone fx-wrap" id="guides" aria-label="Good to know">
+      <div class="fx-head">
+          <div><span class="f-kicker">Good to know</span><h2 class="f-display f-l fx-split">Renter<br>guides</h2></div>
+          <div data-in="up"><p class="f-body">Straight answers on the neighbourhood, layouts and renting new in Ottawa, from our Journal.</p></div>
+        </div>
+      <div class="jr-list">
+          <a href="/blog/beechwood-collection-rent-floor-plans" class="jr-row">
+            <span class="jr-mono jr-date">Guide</span>
+            <span class="jr-row-main"><span class="jr-row-title">Beechwood Collection rent and floor plans</span><span class="jr-row-sub">Every suite, size and price at 82 Genest St.</span></span>
+            <span class="jr-mono jr-row-cat">Journal</span>
+            <span class="jr-arrow"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg></span>
+          </a>
+          <a href="/blog/2-bedroom-1-bath-vs-2-bath-ottawa" class="jr-row">
+            <span class="jr-mono jr-date">Guide</span>
+            <span class="jr-row-main"><span class="jr-row-title">2 bedroom, 1 bath vs 2 bath</span><span class="jr-row-sub">Which layout is worth it for couples and roommates.</span></span>
+            <span class="jr-mono jr-row-cat">Journal</span>
+            <span class="jr-arrow"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg></span>
+          </a>
+          <a href="/blog/living-in-vanier-ottawa-renters-guide" class="jr-row">
+            <span class="jr-mono jr-date">Guide</span>
+            <span class="jr-row-main"><span class="jr-row-title">Living in Vanier, Ottawa</span><span class="jr-row-sub">An honest renter's guide to the neighbourhood.</span></span>
+            <span class="jr-mono jr-row-cat">Journal</span>
+            <span class="jr-arrow"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg></span>
+          </a>
+          <a href="/blog/renting-near-rockcliffe-park-new-edinburgh-manor-park" class="jr-row">
+            <span class="jr-mono jr-date">Guide</span>
+            <span class="jr-row-main"><span class="jr-row-title">Renting near Rockcliffe Park and New Edinburgh</span><span class="jr-row-sub">Ottawa's leafy east end, and where to rent nearby.</span></span>
+            <span class="jr-mono jr-row-cat">Journal</span>
+            <span class="jr-arrow"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg></span>
+          </a>
+          <a href="/blog/best-places-to-live-near-downtown-ottawa" class="jr-row">
+            <span class="jr-mono jr-date">Guide</span>
+            <span class="jr-row-main"><span class="jr-row-title">Best places to live near downtown Ottawa</span><span class="jr-row-sub">Neighbourhoods within 3 km of Parliament Hill, compared.</span></span>
+            <span class="jr-mono jr-row-cat">Journal</span>
+            <span class="jr-arrow"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg></span>
+          </a>
+          <a href="/blog/brand-new-apartments-ottawa-what-to-know" class="jr-row">
+            <span class="jr-mono jr-date">Guide</span>
+            <span class="jr-row-main"><span class="jr-row-title">Renting a brand new apartment in Ottawa</span><span class="jr-row-sub">What you get, and what to ask before you sign.</span></span>
+            <span class="jr-mono jr-row-cat">Journal</span>
+            <span class="jr-arrow"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg></span>
+          </a>
+      </div>
+    </section>
+
     <section class="fx-sec fx-wrap" id="faq" aria-label="Questions">
       <div class="fx-head fx-head--single">
           <div><span class="f-kicker">Questions, answered</span><h2 class="f-display f-l fx-split">Beechwood FAQ</h2></div>
@@ -518,8 +736,17 @@
 <details><summary><span class="f-display f-s">When can I move in?</span><i aria-hidden="true"></i></summary><p>Beechwood Collection is now leasing, with move-ins starting early 2027. Applying now lets you lock in your rent and choose your floor and unit before the building opens.</p></details>
 <details><summary><span class="f-display f-s">Are all the suites two bedrooms?</span><i aria-hidden="true"></i></summary><p>Yes. All 8 suites are two bedroom homes from 860 to 920 sq ft. Ground floor suites have one full bathroom; suites on the 2nd to 4th floors have two full bathrooms.</p></details>
 <details><summary><span class="f-display f-s">What lease terms are available?</span><i aria-hidden="true"></i></summary><p>You can choose a 1 year, 2 year, or 3 year or longer lease.</p></details>
-<details><summary><span class="f-display f-s">What is included in each suite?</span><i aria-hidden="true"></i></summary><p>Every suite includes an in-suite washer and dryer, high ceilings, premium kitchen finishes, a private balcony or patio, keyless entry, HRV ventilation, and a smart thermostat. The building also has dedicated storage units and bicycle storage.</p></details>
-<details><summary><span class="f-display f-s">Where is Beechwood Collection?</span><i aria-hidden="true"></i></summary><p>Beechwood Collection is at 82 Genest St. in Beechwood South, Ottawa, a short walk from the caf&eacute;s and shops on Beechwood Avenue and about two minutes from the Ottawa River Pathway. OC Transpo buses run into downtown Ottawa.</p></details>
+<details><summary><span class="f-display f-s">What is included in each suite?</span><i aria-hidden="true"></i></summary><p>Every suite includes an in-suite washer and dryer, brand new appliances, modern finishes, high ceilings, large windows, a private balcony or patio, keyless entry, a heat pump for heating and air conditioning, HRV ventilation, a smart thermostat and sound insulation between suites. The building also has dedicated storage units and bicycle storage.</p></details>
+<details><summary><span class="f-display f-s">Where is Beechwood Collection?</span><i aria-hidden="true"></i></summary><p>Beechwood Collection is at 82 Genest St. in Beechwood South, Ottawa, on the Vanier side of Beechwood Avenue, a few minutes&rsquo; walk from the caf&eacute;s, shops and Metro grocery store on Beechwood. New Edinburgh, Rideau Hall and the river pathways are close by, and OC Transpo buses run into downtown Ottawa.</p></details>
+<details><summary><span class="f-display f-s">Do the suites have air conditioning?</span><i aria-hidden="true"></i></summary><p>Yes. Every suite has its own heat pump for heating and air conditioning, controlled by a smart thermostat, plus HRV ventilation for fresh air.</p></details>
+<details><summary><span class="f-display f-s">What internet options are available?</span><i aria-hidden="true"></i></summary><p>You can choose your provider, with access to Bell Fibe or Rogers.</p></details>
+<details><summary><span class="f-display f-s">Are the suites quiet?</span><i aria-hidden="true"></i></summary><p>Yes. The building has sound insulation in the walls and floors between suites, so you hear your own home and not your neighbours.</p></details>
+<details><summary><span class="f-display f-s">Are the appliances new?</span><i aria-hidden="true"></i></summary><p>Yes. Every suite has brand new appliances, including an in-suite washer and dryer. You will be the first person to use them.</p></details>
+<details><summary><span class="f-display f-s">Are there accessible suites?</span><i aria-hidden="true"></i></summary><p>Yes. Beechwood Collection includes fully accessible suites, and the ground floor Mackay suites have at-grade access with no stairs.</p></details>
+<details><summary><span class="f-display f-s">Is Beechwood Collection in Vanier or Beechwood?</span><i aria-hidden="true"></i></summary><p>Both, in a sense. It sits on the Vanier side of Beechwood Avenue in the K1L area, a few minutes&#x27; walk from Beechwood&#x27;s shops and close to New Edinburgh, Lindenlea and Rockcliffe Park.</p></details>
+<details><summary><span class="f-display f-s">How far is Beechwood Collection from downtown Ottawa?</span><i aria-hidden="true"></i></summary><p>About 2 km from the ByWard Market and the University of Ottawa, and about 3 km from Parliament Hill. That is roughly 10 to 15 minutes by bike, and OC Transpo buses run into downtown.</p></details>
+<details><summary><span class="f-display f-s">Which suite is best for roommates?</span><i aria-hidden="true"></i></summary><p>The two bath Manor and Rideau suites suit roommates best, since each person gets a bathroom. A Manor suite works out to $1,200 each per month when split two ways.</p></details>
+<details><summary><span class="f-display f-s">What deposit is required?</span><i aria-hidden="true"></i></summary><p>Deposits follow Ontario rules: a deposit of up to one month&#x27;s rent, applied to your last month. Ontario does not allow damage deposits.</p></details>
 <details><summary><span class="f-display f-s">How do I apply?</span><i aria-hidden="true"></i></summary><p>Fill out the short application form on this page. Our team follows up with availability and next steps. Screening includes a quick credit check plus a look at your rental history, income, and references.</p></details></div>
     </section>
 
