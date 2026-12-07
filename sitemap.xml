@@ -52,7 +52,7 @@
 
   <url>
     <loc>https://forterahomes.ca/blog/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -185,6 +185,36 @@
   <url>
     <loc>https://forterahomes.ca/blog/mli-select-points-50-70-100-small-apartment-building</loc>
     <lastmod>2026-11-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://forterahomes.ca/blog/living-in-vanier-ottawa-renters-guide</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://forterahomes.ca/blog/brand-new-apartments-ottawa-what-to-know</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://forterahomes.ca/blog/2-bedroom-1-bath-vs-2-bath-ottawa</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://forterahomes.ca/blog/renting-near-rockcliffe-park-new-edinburgh-manor-park</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://forterahomes.ca/blog/best-places-to-live-near-downtown-ottawa</loc>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
