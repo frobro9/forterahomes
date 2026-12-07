@@ -968,3 +968,4 @@ a.fx-card:hover .fx-card-media--plan img { transform: none; }
 .fx-dist .fx-table { font-size: 0.9rem; }
 .fx-dist-note { margin-top: 0.7rem; font-size: 0.8rem; color: var(--muted); }
 #guides .jr-list { margin-top: 0; }
+.fx-points + .btn-line { margin-top: clamp(2rem, 3.5vw, 2.8rem); }
