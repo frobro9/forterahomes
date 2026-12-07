@@ -925,3 +925,8 @@ img.has-label { object-position: 100% 100%; }
 /* Hero over a light photo (contact page bedroom): deeper tint so white text reads */
 .fx-phero--light::after { background: linear-gradient(180deg, rgba(20,18,16,0.6) 0%, rgba(20,18,16,0.42) 40%, rgba(20,18,16,0.78) 100%); }
 .fx-phero--light .f-display, .fx-phero--light .f-body, .fx-phero--light .f-kicker { text-shadow: 0 2px 28px rgba(0,0,0,0.35); }
+
+/* A floor plan shown whole (not cropped) on a white card, e.g. Our Work 02 Design */
+.fx-card-media--plan { background: #fff; border: 1px solid var(--line); }
+.fx-card-media--plan img { object-fit: contain; padding: 4% 3%; }
+a.fx-card:hover .fx-card-media--plan img { transform: none; }
