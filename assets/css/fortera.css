@@ -969,3 +969,7 @@ a.fx-card:hover .fx-card-media--plan img { transform: none; }
 .fx-dist-note { margin-top: 0.7rem; font-size: 0.8rem; color: var(--muted); }
 #guides .jr-list { margin-top: 0; }
 .fx-points + .btn-line { margin-top: clamp(2rem, 3.5vw, 2.8rem); }
+
+/* Press page */
+.fx-press-facts th { border-bottom-color: var(--line); width: 9rem; }
+.fx-press-note { margin-bottom: clamp(1.8rem, 3.5vw, 2.8rem); }
